@@ -1,4 +1,4 @@
-# Olá, sou a Ednay Franca 👋
+# Olá, sou a Ednay França 👋
 
 ![Local](https://img.shields.io/badge/Ouro%20Preto%2C%20Olinda--PE-6A737D?style=flat-square&logo=googlemaps)
 ![MEI](https://img.shields.io/badge/Atendimento-MEI-0EA5E9?style=flat-square)
@@ -53,7 +53,7 @@ GIF gerado automaticamente todo dia à meia-noite (horário de Olinda) por uma G
 
 | Mês | Marcos |
 | --- | --- |
-| Nov/2026 | Conta criada · repositório **efcix** no ar · vitrine com as 99 ferramentas publicada em `efcix.pages.dev` |
+| Nov/2026 | Conta criada · repositório **efcix** no ar · vitrine com as 99 ferramentas publicada |
 
 ## 📬 Contato
 

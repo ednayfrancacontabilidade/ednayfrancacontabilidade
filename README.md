@@ -21,15 +21,14 @@ Serviços previdenciários via ADM e **Mentoria MEI do Zero** 🚀
   </tr>
 </table>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ednayfrancacontabilidade&theme=react-dark&hide_border=true&area=true" alt="Grafo de atividade" />
-
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ednayfrancacontabilidade&theme=dark&layout=compact" alt="Linguagens mais usadas" />
 
 ## 🏆 Conquistas
 
-<img src="https://github-profile-trophy.vercel.app/?username=ednayfrancacontabilidade&theme=darkhub&no-frame=true" alt="Troféus" />
+<a href="https://github.com/ednayfrancacontabilidade?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?color=blueviolet&label=Seguidores&query=$.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fednayfrancacontabilidade&style=for-the-badge" alt="Seguidores" /></a>
+<a href="https://github.com/ednayfrancacontabilidade?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?color=0EA5E9&label=Reposit%C3%B3rios%20p%C3%BAblicos&query=$.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fednayfrancacontabilidade&style=for-the-badge" alt="Repositórios públicos" /></a>
 
-*Novas conquistas aparecem conforme commits, pull requests, issues e repositórios se acumulam.*
+*Os números se atualizam sozinhos conforme o perfil cresce.*
 
 ## 🐍 Cobra das contribuições
 
@@ -43,10 +42,10 @@ GIF gerado automaticamente todo dia à meia-noite (horário de Olinda) por uma G
 
 ## 🎯 Metas do EFCIX
 
-![Fase 0 — Base](https://progress-bar.dev/80/?title=Fase%200%20%E2%80%94%20Base%20do%20EFCIX%20%28reposit%C3%B3rio%2C%20Pages%2C%20vitrine%2C%20dom%C3%ADnio%29)
-![Fase 1 — Escala 5x2](https://progress-bar.dev/40/?title=Fase%201%20%E2%80%94%20MVP%20Escala%205x2%20at%C3%A9%2010%2F12%2F2026)
-![Fase 2 — Isca de captação](https://progress-bar.dev/10/?title=Fase%202%20%E2%80%94%207%20ferramentas%20gratuitas%20%281%2C%202%2C%2010%2C%2020%2C%2021%2C%2092%2C%2093%29)
-![Mentoria MEI do Zero](https://progress-bar.dev/5/?title=Mentoria%20MEI%20do%20Zero%20%F0%9F%9A%80)
+![Fase 0 — Base](https://progress-bar.xyz/80/?title=Fase%200%20-%20Base%20do%20EFCIX)
+![Fase 1 — Escala 5x2](https://progress-bar.xyz/40/?title=Fase%201%20-%20MVP%20Escala%205x2%20at%C3%A9%2010%2F12%2F2026)
+![Fase 2 — Isca de captação](https://progress-bar.xyz/10/?title=Fase%202%20-%207%20ferramentas%20gratuitas)
+![Mentoria MEI do Zero](https://progress-bar.xyz/5/?title=Mentoria%20MEI%20do%20Zero)
 
 ## 🧭 Diário de bordo
 
@@ -60,4 +59,3 @@ GIF gerado automaticamente todo dia à meia-noite (horário de Olinda) por uma G
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40ednayfrancacontabilidade-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ednayfrancacontabilidade)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%20(81)%2098447--4821-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5581984474821)
-[![EFCIX — ferramentas gratuitas](https://img.shields.io/badge/efcix.pages.dev-ferramentas%20gratuitas-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://efcix.pages.dev)

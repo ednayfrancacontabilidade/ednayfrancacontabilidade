@@ -16,17 +16,17 @@ Serviços previdenciários via ADM e **Mentoria MEI do Zero** 🚀
 
 <table>
   <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=ednayfrancacontabilidade&show_icons=true&theme=dark" alt="Stats GitHub" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ednayfrancacontabilidade&theme=github_dark" alt="Stats GitHub" /></td>
     <td><img src="https://streak-stats.demolab.com?user=ednayfrancacontabilidade&theme=dark" alt="Streak" /></td>
   </tr>
 </table>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ednayfrancacontabilidade&theme=dark&layout=compact" alt="Linguagens mais usadas" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ednayfrancacontabilidade&theme=github_dark" alt="Linguagens mais usadas" />
 
 ## 🏆 Conquistas
 
-<a href="https://github.com/ednayfrancacontabilidade?tab=followers"><img src="https://img.shields.io/badge/dynamic/json?color=blueviolet&label=Seguidores&query=$.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fednayfrancacontabilidade&style=for-the-badge" alt="Seguidores" /></a>
-<a href="https://github.com/ednayfrancacontabilidade?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?color=0EA5E9&label=Reposit%C3%B3rios%20p%C3%BAblicos&query=$.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fednayfrancacontabilidade&style=for-the-badge" alt="Repositórios públicos" /></a>
+<a href="https://github.com/ednayfrancacontabilidade?tab=followers"><img src="https://img.shields.io/github/followers/ednayfrancacontabilidade?style=for-the-badge&label=Seguidores&color=blueviolet" alt="Seguidores" /></a>
+<a href="https://github.com/ednayfrancacontabilidade?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-visitar-0EA5E9?style=for-the-badge&logo=github" alt="Repositórios públicos" /></a>
 
 *Os números se atualizam sozinhos conforme o perfil cresce.*
 
@@ -42,9 +42,9 @@ GIF gerado automaticamente todo dia à meia-noite (horário de Olinda) por uma G
 
 ## 🎯 Metas do EFCIX
 
-![Fase 0 — Base](https://progress-bar.xyz/80/?title=Fase%200%20-%20Base%20do%20EFCIX)
-![Fase 1 — Escala 5x2](https://progress-bar.xyz/40/?title=Fase%201%20-%20MVP%20Escala%205x2%20at%C3%A9%2010%2F12%2F2026)
-![Fase 2 — Isca de captação](https://progress-bar.xyz/10/?title=Fase%202%20-%207%20ferramentas%20gratuitas)
+![Fase 0 — Base](https://progress-bar.xyz/100/?title=Fase%200%20-%20Base%20do%20EFCIX)
+![Fase 1 — Escala 5x2](https://progress-bar.xyz/100/?title=Fase%201%20-%20Escala%205x2%20publicada)
+![Fase 2 — Isca de captação](https://progress-bar.xyz/15/?title=Fase%202%20-%207%20ferramentas%20gratuitas)
 ![Mentoria MEI do Zero](https://progress-bar.xyz/5/?title=Mentoria%20MEI%20do%20Zero)
 
 ## 🧭 Diário de bordo
@@ -54,6 +54,7 @@ GIF gerado automaticamente todo dia à meia-noite (horário de Olinda) por uma G
 | Mês | Marcos |
 | --- | --- |
 | Nov/2026 | Conta criada · repositório **efcix** no ar · vitrine com as 99 ferramentas publicada |
+| Dez/2026 | Login por CNPJ e área do cliente · Escala 5x2 em 3 modos · release **EFCIX 1.1** |
 
 ## 📬 Contato
 

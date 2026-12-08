@@ -1,9 +1,9 @@
 # Olá, sou a Ednay França 👋
 
-![Local](https://img.shields.io/badge/Ouro%20Preto%2C%20Olinda--PE-6A737D?style=flat-square&logo=googlemaps)
-![MEI](https://img.shields.io/badge/Atendimento-MEI-0EA5E9?style=flat-square)
-![Simples Nacional](https://img.shields.io/badge/Expertise-Simples%20Nacional-8250DF?style=flat-square)
-![Lucro Presumido](https://img.shields.io/badge/Expertise-Lucro%20Presumido-DB61A2?style=flat-square)
+![Local](https://raw.githubusercontent.com/ednayfrancacontabilidade/ednayfrancacontabilidade/main/badges/local.svg)
+![MEI](https://raw.githubusercontent.com/ednayfrancacontabilidade/ednayfrancacontabilidade/main/badges/mei.svg)
+![Simples Nacional](https://raw.githubusercontent.com/ednayfrancacontabilidade/ednayfrancacontabilidade/main/badges/simples.svg)
+![Lucro Presumido](https://raw.githubusercontent.com/ednayfrancacontabilidade/ednayfrancacontabilidade/main/badges/presumido.svg)
 
 Contadora em **Ouro Preto, Olinda-PE**. Expertise em **MEI, Simples Nacional e Lucro Presumido**.
 Serviços previdenciários via ADM e **Mentoria MEI do Zero** 🚀
@@ -25,10 +25,7 @@ Serviços previdenciários via ADM e **Mentoria MEI do Zero** 🚀
 
 ## 🏆 Conquistas
 
-<a href="https://github.com/ednayfrancacontabilidade?tab=followers"><img src="https://img.shields.io/github/followers/ednayfrancacontabilidade?style=for-the-badge&label=Seguidores&color=blueviolet" alt="Seguidores" /></a>
-<a href="https://github.com/ednayfrancacontabilidade?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-visitar-0EA5E9?style=for-the-badge&logo=github" alt="Repositórios públicos" /></a>
-
-*Os números se atualizam sozinhos conforme o perfil cresce.*
+⭐ [Seguidores no GitHub](https://github.com/ednayfrancacontabilidade?tab=followers) · 📁 [Repositórios públicos](https://github.com/ednayfrancacontabilidade?tab=repositories)
 
 ## 🐍 Cobra das contribuições
 
@@ -58,5 +55,5 @@ GIF gerado automaticamente todo dia à meia-noite (horário de Olinda) por uma G
 
 ## 📬 Contato
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40ednayfrancacontabilidade-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ednayfrancacontabilidade)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%20(81)%2098447--4821-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5581984474821)
+[![Instagram](https://raw.githubusercontent.com/ednayfrancacontabilidade/ednayfrancacontabilidade/main/badges/instagram.svg)](https://instagram.com/ednayfrancacontabilidade)
+[![WhatsApp](https://raw.githubusercontent.com/ednayfrancacontabilidade/ednayfrancacontabilidade/main/badges/whatsapp.svg)](https://wa.me/5581984474821)

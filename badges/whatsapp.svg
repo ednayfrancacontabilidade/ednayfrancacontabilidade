@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="28" role="img" aria-label="WHATSAPP: (81) 98447-4821">
+  <title>WHATSAPP: (81) 98447-4821</title>
+  <g>
+    <rect width="83" height="28" fill="#555"/>
+    <rect x="83" width="135" height="28" fill="#25D366"/>
+    <rect width="218" height="28" fill="url(#b)" opacity=".12"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="bold" letter-spacing="1">
+    <text x="41.5" y="19" textLength="59" lengthAdjust="spacingAndGlyphs">WHATSAPP</text>
+    <text x="150.5" y="19" textLength="111" lengthAdjust="spacingAndGlyphs">(81) 98447-4821</text>
+  </g>
+</svg>

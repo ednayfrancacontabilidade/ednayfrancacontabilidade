@@ -10,6 +10,10 @@ Serviços previdenciários via ADM e **Mentoria MEI do Zero** 🚀
 
 > Este perfil é meu **painel de evolução no GitHub**: os widgets abaixo se atualizam sozinhos e acompanham o crescimento do escritório e do projeto **EFCIX** commit a commit.
 
+## 🌐 Site do projeto duo
+
+Guia de design e scripting do Moho Pro: [ednayfrancacontabilidade.github.io/duo](https://ednayfrancacontabilidade.github.io/duo/)
+
 ---
 
 ## 📊 Minha evolução no GitHub
